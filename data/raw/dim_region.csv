@@ -1,0 +1,7 @@
+region_id,region_name,country,geo_group,currency_code,region_type,avg_logistics_multiplier
+R01,North America,USA,NA,USD,Core,1.0
+R02,Europe,Germany,EMEA,EUR,Core,1.05
+R03,APAC,China,APAC,CNY,Core,1.1
+R04,Latin America,Brazil,LATAM,BRL,Emerging,1.2
+R05,Middle East & Africa,UAE,EMEA,AED,Emerging,1.25
+R06,ANZ,Australia,APAC,AUD,Core,1.08

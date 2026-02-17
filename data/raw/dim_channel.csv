@@ -1,0 +1,5 @@
+channel_id,channel_name,channel_type,is_direct,avg_discount_rate
+C01,Direct,Direct,True,0.04
+C02,Partner,Partner,False,0.12
+C03,Online,Marketplace,False,0.08
+C04,Enterprise,Direct,True,0.06
